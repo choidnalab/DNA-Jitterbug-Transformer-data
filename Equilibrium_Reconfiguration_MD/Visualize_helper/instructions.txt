@@ -1,0 +1,3 @@
+1. Select .top and .dat files and drag and drop into https://sulcgroup.github.io/oxdna-viewer/ in the browser.
+2. After the structure is visualized, drag and drop the json file, you should see overlay coloring.
+3. Drag and drop the helper.js file which hides unneccessary nucleotides.

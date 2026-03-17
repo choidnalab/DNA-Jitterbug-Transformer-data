@@ -1,0 +1,25 @@
+{
+    "output": {
+        "print_every": "1000.0",
+        "name": "com_distance.txt",
+        "cols": [
+            {
+                "type": "distance",
+                "particle_1": "41",
+                "particle_2": "0",
+                "PBC": "1"
+            }
+        ]
+    },
+
+    "output_1": {
+        "print_every": "1000.0",
+        "name": "hb_list.txt",
+        "cols": [
+            {
+                "type": "hb_list",
+                "order_parameters_file": "op.txt"
+            }
+        ]
+    }
+}

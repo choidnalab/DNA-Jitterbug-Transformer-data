@@ -1,0 +1,52 @@
+{
+order_parameter = bond
+name = always_hbonded
+pair0= 60, 36
+pair1= 21, 75
+pair2= 22, 74
+pair3= 23, 73
+pair4= 24, 72
+pair5= 25, 71
+pair6= 26, 70
+pair7= 27, 69
+pair8= 28, 68
+pair9= 29, 67
+pair10= 30, 66
+pair11= 31, 65
+pair12= 32, 64
+pair13= 33, 63
+pair14= 34, 62
+pair15= 35, 61
+pair16= 5, 49
+pair17= 76, 20
+pair18= 77, 19
+pair19= 78, 18
+pair20= 79, 17
+pair21= 80, 16
+pair22= 81, 15
+pair23= 82, 14
+pair24= 83, 13
+pair25= 12, 42
+pair26= 11, 43
+pair27= 10, 44
+pair28= 9, 45
+pair29= 8, 46
+pair30= 7, 47
+pair31= 6, 48
+
+
+}
+{
+order_parameter = bond
+name = nts_of_interest
+pair32 = 55, 41
+pair33 = 59, 37
+pair34 = 58, 38
+pair35 = 57, 39
+pair36 = 56, 40
+pair37 = 54, 0
+pair38 = 50, 4
+pair39 = 51, 3
+pair40 = 52, 2
+pair41 = 53, 1
+}

@@ -1,0 +1,42 @@
+####  PROGRAM PARAMETERS  ####
+backend = CPU
+backend_precision = double
+#seed = 42
+
+####    SIM PARAMETERS    ####
+sim_type = VMMC
+max_cluster_size = 10
+ensemble = NVT
+steps = 600e6
+
+check_energy_every = 100000 
+check_energy_threshold = 1.e-4 
+delta_translation = 0.1 
+delta_rotation = 0.2 
+T = 20C
+maxclust = 12 
+small_system = 1 
+verlet_skin = 1.00 
+umbrella_sampling = 1
+op_file = op.txt
+weights_file = wfile.txt
+safe_weights = 0
+default_weight = 0
+observables_file = observables.json
+salt_concentration = 1
+init_hist_file = last_hist.dat
+### Seq. Dependence ##########
+use_average_seq = 1 
+####    INPUT / OUTPUT    ####
+topology = 2hb.top
+conf_file = last_conf.dat
+trajectory_file = trajectory.dat
+log_file = log.log
+no_stdout_energy = 0
+restart_step_counter = 1
+energy_file = energy.dat
+external_forces = 1
+external_forces_file = force
+print_conf_interval = 1e6
+print_energy_every = 1e3 
+time_scale = linear

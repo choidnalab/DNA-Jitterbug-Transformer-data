@@ -1,0 +1,46 @@
+
+CUDA_list = verlet
+CUDA_sort_every = 0
+T = 20C
+backend = CUDA
+#CUDA_device = 2
+backend_precision = mixed
+cells_auto_optimisation = false
+conf_file = last_conf_octa.dat
+diff_coeff = 2.5
+dt = 0.005
+edge_n_forces = 1
+energy_file = energy.dat
+ensemble = nvt
+external_forces = 0
+# external_forces_as_JSON = true
+# external_forces_file = forces.json
+fix_diffusion = false
+interaction_type = DNA2
+lastconf_file = last_conf.dat
+log_file = log.log
+max_density_multiplier = 3
+max_io = 5
+newtonian_steps = 103
+no_stdout_energy = 0
+print_conf_interval = 1e6
+print_energy_every = 1e4
+refresh_vel = 1
+restart_step_counter = 1
+salt_concentration = 1.0
+sim_type = MD
+steps = 100e6
+thermostat = john
+time_scale = linear
+topology = octa.top
+trajectory_file = trajectory.dat
+use_edge = 1
+verlet_skin = 0.5
+data_output_1 = {
+	name = energies/energy_
+	update_name_with_time = 1
+	print_every = 1e3
+	col_1 = {
+		type = pair_energy
+	}
+}
